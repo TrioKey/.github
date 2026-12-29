@@ -14,7 +14,6 @@ No account. No server holding your data.
 ![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)
 ![Platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-blue?style=flat-square)
 ![Built with](https://img.shields.io/badge/built%20with-Flutter%20%2B%20Rust-02569B?style=flat-square)
-![Pricing](https://img.shields.io/badge/pricing-one--time%20%249.99%20(planned)-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/license-to%20be%20announced-lightgrey?style=flat-square)
 
 </div>
@@ -29,7 +28,6 @@ No account. No server holding your data.
 | 🔐 **Three in one** | Passwords, TOTP codes, and passkeys in a single vault, with system AutoFill on iOS and Android. |
 | 📱 **Five platforms, one experience** | iOS, Android, macOS, Windows, and Linux — Flutter UI with a Rust core. |
 | 🛠️ **Built for developers too** | Developer credentials and Web3 cold-backup entries live alongside everyday logins. |
-| 💳 **One-time purchase** | Planned at **$9.99** — no subscription. |
 
 ## 🚧 Status
 
